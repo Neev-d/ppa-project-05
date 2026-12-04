@@ -7,7 +7,7 @@ III Semester R&AI, School of ECE, REVA University
 |------|-----|--------|
 | Neev Dave | R25EV029 | @Neev-d |
 | Venkat Krishna G | R25EV058 | @venkatkrishnag3 |
-| Charan Gowda | R25EV0032 | @zanzech |
+| Tapasay Gupta | R25EV0032 | @zanzech |
 
 ## What this project does
 To achieve contactless, low-cost, and tamper-resistant attendance logging, this system decouples video capture from heavy biometric computation:
